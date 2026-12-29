@@ -1,0 +1,1 @@
+Ask a question in [Discussions](https://github.com/duskgrass/duskgrass/discussions). Report a bug in [Issues](https://github.com/duskgrass/duskgrass/issues/new/choose). Leave out names, paths and anything private.
